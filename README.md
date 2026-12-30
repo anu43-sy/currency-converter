@@ -1,6 +1,7 @@
 # Currency Converter
 
 A responsive web application built with HTML, CSS, and JavaScript that converts currencies in real time and dynamically updates country flags.
+**Live Demo:** [https://anu43-sy.github.io/currency-converter/](https://anu43-sy.github.io/currency-converter/)
 
 ## Features
 
